@@ -1284,12 +1284,12 @@ class Component extends DCLogic {
         { tag: 'ULTRAMETRIC SYNTHESIS', title: 'One tree, many libraries', body: 'Cluster picks a family of sounds and Variant a member of it, the same way in every library. From vibrating strings to strange attractors, you only learn the map once.' },
         { tag: 'LAYERING', title: 'Two sounds, one point to move', body: 'Play two libraries inside the same voice. Choose whether B blends with A, supports it or gives it the attack, then drag a single point until it fits.' },
         { tag: 'EIGEN MOD', title: 'Drop movement on a knob', body: 'Draw a shape, drag it onto a knob and it moves with every note, even deep inside a sound library. A ring on the knob shows how far it goes, so you always see what is moving and how much.' },
-        { tag: 'EIGEN ORBIT', title: 'A sequencer that plays the space', body: 'Hold a chord and Orbit walks the system\u2019s own geometry, braiding voices as they cross. EVO mode evolves forever without repeating; FRZ freezes a walk into an editable 64-step loop. Generative music from structure, not randomness.' }
+        { tag: 'ORBIT', title: 'Hold a chord, get a melody', body: 'Orbit works out the key you are playing in and writes a line that fits it. Keep the one you like, move any note by hand, or ask for a new idea. When you only want an arpeggio, it does that too.' }
       ],
 
       demos: [
         { title: 'Adelic Lattice — evolving pad', sub: 'LIBRARY DEMO · DRY, NO EXTERNAL FX' },
-        { title: 'Eigen Orbit — generative sequence', sub: 'EVO MODE · ONE CHORD HELD' },
+        { title: 'Orbit — a melody from one chord', sub: 'MELODY MODE · ONE CHORD HELD' },
       ],
 
       families: [
@@ -1305,11 +1305,11 @@ class Component extends DCLogic {
         { tag: 'ULTRAMETRIC SYNTHESIS', title: 'One map for every library', body: 'Every library holds 256 timbres in 16 families. Cluster picks the family and Variant the member, in small steps among relatives. Some libraries are built on spectra or FM; others are strings, networks and chaotic systems running live. The way you move through them is always the same.' },
         { tag: 'LAYERING', title: 'Two layers per voice', body: 'Two libraries within a single voice, set from one square. Blend, Support and Punch decide what the second sound does for the first; one point does the mixing, and Balance, Octave, Detune and Glue give the final touch.' },
         { tag: 'EIGEN MOD', title: 'All your routes in one table', body: 'Everything you drop on a knob lands here: 16 routes, each with its source, its target, how much it moves, a second source to control it and a curve. Build a patch from the table, or use it to check what is moving.', img: './assets/synth/mod.webp', imgAlt: 'The MOD tab: a Shaper in draw mode, eight macros and the EIGEN MOD table with eight of its 16 routes on' },
-        { tag: 'FX CHAIN', title: 'Effects grown from the same math', body: 'A master chain built from the same mathematical research as the sound libraries — Chebyshev distortion, a p-adic wavefolder and bitcrusher, quantum beats — with a built-in version of Kindred, and a resonance tamer guarding the output.', img: './assets/synth/fx.webp', imgAlt: 'The FX tab: Kindred, Chebyshev Dist, Wavefolder, Bitcrush and Quantum Beats' },
-        { tag: 'EIGEN ORBIT', title: 'Generative sequencer & arpeggiator', body: 'Classic arp modes plus a generative mode that walks the system\u2019s gravity field, braiding voice-leading as lines cross. EVO evolves live and never repeats exactly; FRZ captures a walk as an editable 64-step loop you can regenerate endlessly.', wide: true, img: './assets/synth/orbit.webp', imgAlt: 'Eigen Scope, Orbit view: EVO mode walking a 16-step loop across the voices' },
-        { tag: 'EIGEN FILTER', title: 'Dual multimode filter per voice', body: 'Two filters, blendable from series to parallel, with exotic types alongside the classics: Comb, Formant and Fractional — plus per-type \u201cfourth dimension\u201d control, drive, key-tracking and dedicated envelope depth.' },
+        { tag: 'FX CHAIN', title: 'Effects grown from the same math', body: 'A master chain built from the same mathematical research as the sound libraries — Chebyshev distortion, a p-adic wavefolder and bitcrusher, quantum beats — with a reverb and a version of Kindred built in, and a resonance tamer guarding the output.', img: './assets/synth/fx.webp', imgAlt: 'The FX tab: Kindred, Prime Verb, Chebyshev Dist, Wavefolder, Bitcrush and Quantum Beats' },
+        { tag: 'EIGEN FILTER', title: 'A filter that hears intervals', body: 'Two filters in every note, side by side or in series, with the classics next to Comb, Formant, Ladder and Fractional. And Factor, which leaves lows and highs alone: it turns the octaves, fifths and thirds inside each note up or down. The curve you see is the sound you get, and it moves as you play.', img: './assets/synth/filter.webp', imgAlt: 'The Eigen Filter tab with Factor: octaves removed, fifths raised, one color for each family' },
+        { tag: 'ORBIT', title: 'Arpeggios, and melodies in your key', body: 'Hold a chord, major or minor, and Orbit picks the scale. Its melody can move along the chord, step by step, or along the Syracuse path, which climbs in small hops and glides back home. Hold the one you like, edit up to 64 steps and it stays with your project.', img: './assets/synth/orbit.webp', imgAlt: 'The Orbit tab: a 16-step melody in A minor, with the notes of the scale around a circle' },
         { tag: 'STABILITY', title: 'Product-grade DSP safety', body: 'Per-voice signal sanitizing, DC blocking, stability clamps for dynamical models, and a final limiter to protect the output.' },
-        { tag: 'LICENSING', title: 'Online first time - then offline works forever', body: '', wide: true }
+        { tag: 'LICENSING', title: 'Online first time - then offline works forever', body: '' }
       ]),
 
       synthSpecs: [
